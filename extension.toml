@@ -1,0 +1,11 @@
+id = "gql"
+name = "GQL"
+version = "0.1.0"
+schema_version = 1
+authors = ["Greger Olsson <greger.olsson@veriscan.se>"]
+description = "ISO GQL support for Zed Editor"
+repository = "https://github.com/gregerolsson/zed-gql"
+
+[grammars.gql]
+repository = "https://github.com/gregerolsson/tree-sitter-gql"
+commit = "0974b639fa45b909b7e6eb0f14de96fefd702734"
