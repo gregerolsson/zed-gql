@@ -2,8 +2,8 @@ name = "GQL"
 grammar = "gql"
 path_suffixes = ["gql"]
 autoclose_before = ",=)}]"
-line_comments = ["-- "]
-block_comment = ["{- ", " -}"]
+line_comments = ["-- ", "// "]
+block_comment = ["/* ", " */"]
 brackets = [
   { start = "{", end = "}", close = true, newline = true },
   { start = "[", end = "]", close = true, newline = true },

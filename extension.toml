@@ -8,4 +8,4 @@ repository = "https://github.com/gregerolsson/zed-gql"
 
 [grammars.gql]
 repository = "https://github.com/gregerolsson/tree-sitter-gql"
-commit = "0974b639fa45b909b7e6eb0f14de96fefd702734"
+commit = "d75de65440e58490ddfa4bc5d40ca99f86ff8de6"

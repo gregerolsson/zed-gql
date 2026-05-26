@@ -1,1 +1,7 @@
-()-[e:Works_for {role: "Manager"}]->()
+-- Find managers at "Acme" who joined in 2001
+/* Block-comment variant */
+// Solidus-comment variant
+
+MATCH (p:Person)-[e:WORKS_FOR {role: "Manager", since: 2001}]->(c:Company {name: "Acme"})
+WHERE p.age > 25 AND p.active = TRUE
+RETURN p.name AS manager, count(e) AS relations
